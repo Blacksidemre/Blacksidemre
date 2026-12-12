@@ -4,17 +4,17 @@
 
 İstatistik mezunuyum ve risk analitiği alanında çalışıyorum. Portföy alımı, tahsilat, hukuki masraf ve operasyon verilerini analiz edilebilir tablolara, izlenebilir KPI’lara ve yönetim raporlarına dönüştürüyorum.
 
-## Öne çıkan çalışmalar
+## Seçili çalışmalar
 
-[![TGA portföy değerlemesi](https://blacksidemre.github.io/projects/npl.png)](https://github.com/Blacksidemre/npl-portfolio-intelligence)
+<table><tr>
+<td width="50%"><a href="https://github.com/Blacksidemre/collection-performance-dashboard"><img src="assets/collections-preview.png" alt="Excel tahsilat verimliliği yönetici paneli"/></a><br/><strong><a href="https://github.com/Blacksidemre/collection-performance-dashboard">Tahsilat ve uzman verimliliği</a></strong><br/>Eş kapsamlı dönem karşılaştırması, uzman ısı haritası ve hesap mutabakatı.</td>
+<td width="50%"><a href="https://github.com/Blacksidemre/credit-default-risk"><img src="assets/credit-project.png" alt="Kredi kartı temerrüt tahmini proje kapağı"/></a><br/><strong><a href="https://github.com/Blacksidemre/credit-default-risk">Kredi temerrüt riski</a></strong><br/>LightGBM, lojistik regresyon, sınıflandırma eşiği ve FastAPI.</td>
+</tr></table>
 
-**[TGA portföy değerlemesi](https://github.com/Blacksidemre/npl-portfolio-intelligence)** · 36 aylık sentetik nakit akışı, portföy segmentleri, senaryolar ve azami teklif fiyatı.
-
-- **[Tahsilat ve çağrı verimliliği](https://github.com/Blacksidemre/collection-performance-dashboard)** · Tahsilat, ödeme sözü dönüşümü ve uzman karşılaştırmaları.
-- **[Kredi temerrüt riski](https://github.com/Blacksidemre/credit-default-risk)** · UCI veri seti, LightGBM ve lojistik regresyon karşılaştırması, sınıflandırma eşiği ve FastAPI.
+- **[TGA portföy değerlemesi](https://github.com/Blacksidemre/npl-portfolio-intelligence)** · 36 aylık sentetik nakit akışı, portföy segmentleri ve azami teklif fiyatı.
 - **[Atakum konut fiyatları](https://github.com/Blacksidemre/Bitirme-Tezi)** · Lisans bitirme tezi, hedonik regresyon, model karşılaştırması ve Streamlit.
-- **[ExcelOps](https://github.com/Blacksidemre/excel-data-segmenter)** · Excel 2024 LTSC için veri kontrolü, dosya ayırma ve mutabakat.
-- **[Satış performansı ve risk](https://github.com/Blacksidemre/sales-performance-risk-dashboard)** · Aylık ciro, kârlılık ve konsantrasyon analizi.
+- **[ExcelOps](https://github.com/Blacksidemre/excel-data-segmenter)** · Excel 2024 LTSC için dosya ayırma, veri kontrolü ve mutabakat otomasyonu.
+- **[Duplicate Audit Studio](https://github.com/Blacksidemre/mukerrer-analiz)** · Değiştirilebilir Excel kriterleri, bileşik anahtar ve kabul kontrolleri.
 
 ## Excel ve veri araçları
 
